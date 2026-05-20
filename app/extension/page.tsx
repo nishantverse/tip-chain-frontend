@@ -65,12 +65,12 @@ export default function ExtensionPage() {
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-[0.9] tracking-tighter text-[#F5F5F5] mb-6">
             TIP CREATORS
             <br />
-            <span className="text-[#6D28FF]">WITHOUT LEAVING</span>
+            <span className="text-[#6D28FF]">DIRECTLY FROM YOUR</span>
             <br />
-            YOUR FEED
+            SOCIAL FEED
           </h1>
           <p className="text-base sm:text-lg text-[#A1A1AA] leading-relaxed max-w-lg mb-8">
-            The TipChain extension integrates directly with Twitter/X. One click to tip, one click to buy tokens. Gas fees? Handled.
+            The TipChain extension integrates directly into Twitter/X. Tip creators or swap tokens instantly with zero gas-fee friction.
           </p>
           <div className="flex flex-wrap gap-4">
             {/* TODO: Link to Chrome Web Store */}
@@ -151,11 +151,10 @@ export default function ExtensionPage() {
                     {['$1', '$5', '$10', '$25'].map((amt) => (
                       <button
                         key={amt}
-                        className={`py-1.5 text-[10px] font-bold border-2 ${
-                          amt === '$10'
+                        className={`py-1.5 text-[10px] font-bold border-2 ${amt === '$10'
                             ? 'border-[#4ADE80] text-[#4ADE80] bg-[#4ADE80]/5'
                             : 'border-[#27272A] text-[#52525B]'
-                        }`}
+                          }`}
                       >
                         {amt}
                       </button>

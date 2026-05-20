@@ -66,14 +66,14 @@ export default function DashboardPage() {
           icon={<DollarSign className="h-4 w-4" />}
         />
         <StatCard
-          label="Supporters"
+          label="Token Holders"
           value={formatNumber(mockDashboardStats.totalSupporters)}
           change={mockDashboardStats.supportersChange}
           icon={<Users className="h-4 w-4" />}
           accentColor="#4ADE80"
         />
         <StatCard
-          label="Token Price"
+          label="Token Valuation"
           value={`$${mockDashboardStats.tokenPrice.toFixed(4)}`}
           change={mockDashboardStats.tokenPriceChange}
           icon={<Coins className="h-4 w-4" />}
@@ -107,11 +107,10 @@ export default function DashboardPage() {
               {['7D', '30D', '90D', 'ALL'].map((period) => (
                 <button
                   key={period}
-                  className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider border-2 ${
-                    period === '30D'
-                      ? 'border-[#6D28FF] text-[#6D28FF] bg-[#6D28FF]/5'
-                      : 'border-transparent text-[#52525B] hover:text-[#A1A1AA]'
-                  }`}
+                  className={`px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider border-2 ${period === '30D'
+                    ? 'border-[#6D28FF] text-[#6D28FF] bg-[#6D28FF]/5'
+                    : 'border-transparent text-[#52525B] hover:text-[#A1A1AA]'
+                    }`}
                 >
                   {period}
                 </button>
@@ -129,11 +128,10 @@ export default function DashboardPage() {
                 </p>
               </div>
               <span
-                className={`flex items-center gap-1 text-xs font-bold tabular-nums mb-1 ${
-                  currentCreator.token.priceChange24h >= 0
-                    ? 'text-[#4ADE80]'
-                    : 'text-[#F97316]'
-                }`}
+                className={`flex items-center gap-1 text-xs font-bold tabular-nums mb-1 ${currentCreator.token.priceChange24h >= 0
+                  ? 'text-[#4ADE80]'
+                  : 'text-[#F97316]'
+                  }`}
               >
                 {currentCreator.token.priceChange24h >= 0 ? (
                   <ArrowUpRight className="h-3 w-3" />
@@ -263,13 +261,12 @@ export default function DashboardPage() {
             >
               {/* Type Icon */}
               <div
-                className={`h-8 w-8 border-2 flex items-center justify-center shrink-0 ${
-                  tx.type === 'tip'
-                    ? 'border-[#4ADE80]/30 text-[#4ADE80]'
-                    : tx.type === 'buy'
+                className={`h-8 w-8 border-2 flex items-center justify-center shrink-0 ${tx.type === 'tip'
+                  ? 'border-[#4ADE80]/30 text-[#4ADE80]'
+                  : tx.type === 'buy'
                     ? 'border-[#6D28FF]/30 text-[#6D28FF]'
                     : 'border-[#F97316]/30 text-[#F97316]'
-                }`}
+                  }`}
               >
                 {tx.type === 'tip' ? (
                   <Zap className="h-4 w-4" />
@@ -295,9 +292,8 @@ export default function DashboardPage() {
 
               {/* Amount */}
               <span
-                className={`text-sm font-black tabular-nums ${
-                  tx.type === 'sell' ? 'text-[#F97316]' : 'text-[#4ADE80]'
-                }`}
+                className={`text-sm font-black tabular-nums ${tx.type === 'sell' ? 'text-[#F97316]' : 'text-[#4ADE80]'
+                  }`}
               >
                 {tx.type === 'sell' ? '-' : '+'}${tx.amount.toFixed(2)}
               </span>

@@ -52,7 +52,7 @@ export default function HomePage() {
             <motion.div variants={fadeUp} className="mb-8">
               <span className="inline-flex items-center gap-2 border-2 border-[#6D28FF] px-4 py-2 text-xs font-bold uppercase tracking-[0.14em] text-[#6D28FF]">
                 <Zap className="h-3.5 w-3.5" strokeWidth={3} />
-                Creator Economy Protocol
+                Decentralized Creator Protocol
               </span>
             </motion.div>
 
@@ -63,9 +63,9 @@ export default function HomePage() {
             >
               YOUR FANS
               <br />
-              <span className="text-[#6D28FF]">OWN A PIECE</span>
+              <span className="text-[#6D28FF]">OWN A STAKE</span>
               <br />
-              OF YOUR STORY
+              IN YOUR SUCCESS
             </motion.h1>
 
             {/* Subline */}
@@ -73,9 +73,7 @@ export default function HomePage() {
               variants={fadeUp}
               className="text-lg sm:text-xl text-[#A1A1AA] max-w-xl leading-relaxed mb-10"
             >
-              Launch your creator token. Let fans tip you directly. Build an
-              on-chain community that grows with you. No middlemen. No platform
-              cuts.
+              Launch your custom creator token. Let fans tip you directly via gas-abstracted micro-tips, and align community incentives through bonding curve appreciation. Reclaim your social capital.
             </motion.p>
 
             {/* CTAs */}
@@ -103,8 +101,8 @@ export default function HomePage() {
               {[
                 { label: 'CREATORS', value: '2,400+' },
                 { label: 'TOTAL TIPPED', value: '$4.2M' },
-                { label: 'TOKENS LAUNCHED', value: '890' },
-                { label: 'SUPPORTERS', value: '52K' },
+                { label: 'TOKENS MINTED', value: '890' },
+                { label: 'TOKEN HOLDERS', value: '52K' },
               ].map((stat) => (
                 <div key={stat.label}>
                   <p className="text-2xl sm:text-3xl font-black text-[#F5F5F5] tabular-nums tracking-tight">
@@ -176,26 +174,26 @@ export default function HomePage() {
               {
                 icon: Coins,
                 step: '01',
-                title: 'LAUNCH TOKEN',
-                desc: 'Create your ERC20 token in minutes. Set supply, name, and initial price.',
+                title: 'MINT YOUR TOKEN',
+                desc: 'Create your custom ERC-20 creator token in seconds. Define your symbol, supply, and launch on a custom bonding curve.',
               },
               {
                 icon: Users,
                 step: '02',
-                title: 'BUILD COMMUNITY',
-                desc: 'Fans buy your token to support you. Token price grows with demand.',
+                title: 'ALIGN COMMUNITY INCENTIVES',
+                desc: 'Fans purchase your token to support you. As demand increases, the token value scales with community growth.',
               },
               {
                 icon: Zap,
                 step: '03',
-                title: 'GET TIPPED',
-                desc: 'Receive direct tips from supporters. No platform cuts. Instant settlement.',
+                title: 'GAS-ABSTRACTED TIPPING',
+                desc: 'Receive direct, real-time tips from supporters. Fully gas-abstracted for frictionless community support.',
               },
               {
                 icon: TrendingUp,
                 step: '04',
-                title: 'GROW TOGETHER',
-                desc: 'Your success is shared. Early supporters benefit as your community grows.',
+                title: 'ASYMMETRIC YIELD',
+                desc: 'Build a shared economy. Early supporters share in your on-chain growth as your community flourishes.',
               },
             ].map((item, i) => (
               <motion.div
@@ -418,11 +416,10 @@ export default function HomePage() {
                     {['$1', '$5', '$10', '$25'].map((amt) => (
                       <button
                         key={amt}
-                        className={`py-2 text-xs font-bold border-2 transition-colors ${
-                          amt === '$5'
-                            ? 'border-[#6D28FF] bg-[#6D28FF]/10 text-[#6D28FF]'
-                            : 'border-[#27272A] text-[#A1A1AA] hover:border-[#6D28FF]'
-                        }`}
+                        className={`py-2 text-xs font-bold border-2 transition-colors ${amt === '$5'
+                          ? 'border-[#6D28FF] bg-[#6D28FF]/10 text-[#6D28FF]'
+                          : 'border-[#27272A] text-[#A1A1AA] hover:border-[#6D28FF]'
+                          }`}
                       >
                         {amt}
                       </button>
