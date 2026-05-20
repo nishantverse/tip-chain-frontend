@@ -9,6 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "framer-motion": "^12.0.0",
+    "lenis": "^1.1.0",
+    "lucide-react": "^0.500.0",
     "next": "16.2.6",
     "react": "19.2.4",
     "react-dom": "19.2.4"
